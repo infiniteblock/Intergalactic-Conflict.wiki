@@ -14,9 +14,9 @@ While the planet has no solid surface, floating research stations and trade outp
 
 **Planet: Silex V**
 
-Silex V is a crystalline desert world, its surface covered in translucent shards that sing when struck by wind or motion. These sonic harmonics carry messages across the land, forming the basis for a unique culture of resonance and rhythm. The native inhabitants, known as the Silari, are composed of living crystal and communicate through synchronized vibrations.
+Silex V is a windswept crystalline desert world, where music is language and stone sings. The terrain is composed of vast glass-like plates that vibrate with resonance when struck by storms or motion, creating planetwide songs that echo through the canyons. The Celestial Pact treats these vibrations as sacred texts, deciphered by harmonic scholars.
 
-The Celestial Pact considers Silex V a cultural treasure. It houses some of the oldest preserved wisdom in the galaxy, etched into harmonic frequencies stored in geological strata. The Silari rarely interact with outsiders, but when they do, they share knowledge in the form of musical memory transmission.
+The native species, the Silari, are crystalline bipeds who perceive sound as color and memory. They share knowledge through synchronized vibration rituals that record their histories in layered harmonic tones. Outsiders must learn to hum their intent before stepping foot on holy ground—lest they be silenced by dissonance.
 
 **Planet: Caerulon**
 

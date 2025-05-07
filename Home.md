@@ -23,22 +23,22 @@ Whether you're a builder, explorer, warlord, or scholar—you'll find your place
 
 ---
 
-## 🛡️ The Factions
+## 🛡️ [The Factions](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/Factions)
 
 Choose your allegiance or stand alone. Each faction offers a different playstyle, tech path, and lore:
 
-- 🛡 **The Sovereign Reach** — Imperialists driven by conquest and tradition  
-- 🧠 **The Aetherion Concord** — Psionic mystics seeking galactic harmony  
-- 🤖 **The Synex Dominion** — AI-driven synthetics evolving beyond flesh  
-- 🦗 **The Hivebound Coalition** — Biological swarms led by hive queens  
-- 🌌 **The Celestial Pact** — Peacekeepers and ancient knowledge bearers  
-- 🔥 **The Obsidian Clade** — Outcasts, pirates, and mercenaries of the void  
+- 🛡 **[The Sovereign Reach](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Sovereign-Reach)** — Imperialists driven by conquest and tradition  
+- 🧠 **[The Aetherion Concord](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Aetherion-Concord)** — Psionic mystics seeking galactic harmony  
+- 🤖 **[The Synex Dominion](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Synex-Dominion)** — AI-driven synthetics evolving beyond flesh  
+- 🦗 **[The Hivebound Coalition](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Hivebound-Coalition)** — Biological swarms led by hive queens  
+- 🌌 **[The Celestial Pact](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Celestial-Pact)** — Peacekeepers and ancient knowledge bearers  
+- 🔥 **[The Obsidian Clade](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Obsidian-Clade)** — Outcasts, pirates, and mercenaries of the void  
 
 Each faction has its own technology trees, hubs, challenges, and homeworlds.
 
 ---
 
-## ⚠️ Contested Space
+## ⚠️ [Uncontrolled & Contested Space](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/Uncontrolled--&-Contested-Space)
 
 Between the stars lies **Contested Space** — a dangerous, unclaimed region filled with:
 

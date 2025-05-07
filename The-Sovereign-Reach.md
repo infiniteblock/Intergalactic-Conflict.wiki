@@ -49,24 +49,7 @@ Music and architecture are martial and grandiose. Even temples are shaped like w
 
 ---
 
-## 🌌 Diplomacy & Threat Assessment
-
-The Reach maintains formal embassies but rarely respects them. Treaties are tactical, not moral. It views pacifism as naïve and mystery as a threat to be solved or subjugated.
-
-| Faction              | Stance               |
-|----------------------|----------------------|
-| Aetherion Concord    | Distrustful (seen as dangerously esoteric) |
-| Synex Dominion       | Neutral (acknowledges utility of logic) |
-| Hivebound Coalition  | Hostile (considers them primitive and abhorrent) |
-| Celestial Pact       | Derisive (respects their order but sees them as soft) |
-| Obsidian Clade       | Vengeful (traitors and rebels) |
-
----
-
-> “The Reach is not merely territory—it is destiny enforced through will.”  
-> — High Executor Varlan Drayk, Command Sermon 998-A
-
-## Controlled Planets
+## 🌑 Controlled Planets
 **Planet: Zerath-9**
 
 Zerath-9 orbits the fading star of a red giant system on the brink of supernova. Its skies are tinged with a permanent crimson hue, and the surface is scorched by unpredictable waves of radiation. The planet’s atmosphere is nearly gone, replaced by a shimmering layer of magnetic energy fields that flicker like auroras.*  Once home to a thriving research colony, the planet is now a forbidden zone, where only rogue explorers and desperate scientists dare to land.
@@ -108,3 +91,22 @@ The moon serves as a base for Sovereign crusades, conquering asteroid colonies a
 Varkalon is a forbidden trial-world, used solely for the Sovereign Reach’s most critical final tests. Its surface is a shifting maze of stone and metallic spires, constantly reshaped by electromagnetic storms. Celestial patterns inscribed across its skies serve as cryptic warnings of death.
 
 Only those who successfully navigate Varkalon’s lethal challenges are entrusted with high command over Sovereign fleets. Those who fail vanish without record, their names purged from all archives. Legends claim the planet itself judges worthiness—its storms, a gauntlet of destiny.
+
+---
+
+## 🌌 Diplomacy & Threat Assessment
+
+The Reach maintains formal embassies but rarely respects them. Treaties are tactical, not moral. It views pacifism as naïve and mystery as a threat to be solved or subjugated.
+
+| Faction              | Stance               |
+|----------------------|----------------------|
+| Aetherion Concord    | Distrustful (seen as dangerously esoteric) |
+| Synex Dominion       | Neutral (acknowledges utility of logic) |
+| Hivebound Coalition  | Hostile (considers them primitive and abhorrent) |
+| Celestial Pact       | Derisive (respects their order but sees them as soft) |
+| Obsidian Clade       | Vengeful (traitors and rebels) |
+
+---
+
+> “The Reach is not merely territory—it is destiny enforced through will.”  
+> — High Executor Varlan Drayk, Command Sermon 998-A

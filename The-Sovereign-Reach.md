@@ -30,7 +30,7 @@ Where the Reach goes, it imposes structure. Border colonies are militarized, fai
 
 ---
 
-## 🪖 Military Doctrine
+## 💂‍♂️ Military Doctrine
 
 The Sovereign Reach favors overwhelming firepower, orbital supremacy, and precise ground invasions. Its armies are compartmentalized into castes: Commanders, Vanguards, Artificers, and Remnants. Each caste maintains strict codes of conduct and dress, and promotion is earned through merit, not wealth.
 

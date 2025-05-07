@@ -51,6 +51,26 @@ Some areas, particularly near Pact-claimed ruins or failed Aetherion relay nodes
 - Mediation tags (if entering as a neutral explorer, diplomat, or scavenger)
 
 ---
+**Planet 17: Kaelisar**
+Kaelisar is a storm-blasted world where ash clouds and lightning storms blot out the sun for months at a time. The terrain is scarred with impact craters and ionized ravines from centuries of orbital bombardment. Kaelisar has no native population left—only war debris and scavenger cults that worship surviving war machines as divine entities.
+
+Unaligned factions use the planet for covert weapons testing and illicit duels, while others believe something ancient and dormant lies beneath the deepest crater—still pulsing with unexplained energy signatures. Kaelisar is an open wound of galactic memory, where every footstep echoes with ruin.
+
+**Planet 19: Solvane**
+Solvane is a frigid, water-poor planet riddled with crystalline fault lines that generate unstable magnetic storms. Once a science colony dedicated to interdimensional research, Solvane now stands empty—its facilities frozen in place and its personnel long vanished. The only clue left behind is a sealed rift pulsing faintly in the polar region.
+
+Visitors to Solvane report disjointed memories, déjà vu, and sightings of themselves in places they haven't yet been. Some say time is fractured here, or that the planet exists across multiple instances of reality. Few stay long, and fewer return unchanged.
+
+**Planet 28: Naruuk**
+Naruuk is a desert world lined with buried monoliths, each covered in a script no known race can decipher. The sands sing at dusk, vibrating with tones that vary depending on the constellation overhead. Some believe the planet itself is an ancient celestial device—its full purpose lost to time.
+
+Treasure hunters flock here in search of alien relics and mythic star-maps. But many are found dead or driven mad, scrawling unknown glyphs into the sand with their bare hands. The planet defies explanation, and its mystery is guarded more by perception than by force.
+
+**Planet 31: Brakkos**
+Brakkos is a shattered mining colony world where tectonic instability has torn apart infrastructure and carved massive abyssal chasms. Gas venting from the deep cracks creates hallucinations and dreamlike states in most humanoids, often causing workers to disappear into the dark willingly.
+
+The planet is now a magnet for cults and seekers of hidden truth, who believe the gas induces divine visions. Every expedition to map the tunnels ends differently, and planetary scans show subtle rearrangements of geography over time. Something beneath Brakkos is waking—and it’s calling upward.
+
 
 ## 📡 Final Advisory
 

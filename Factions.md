@@ -21,5 +21,5 @@ Main Faction's
 * Rhudaxx, Halixor, Braalor, Ossurian, Drelgar-7
 ---
 ### **Contested Space**: 16 planets
-* 
+* Kaelisar, Solvane, Naruuk, Brakkos, Nemeris, Relkara, Vyssan, Iridex, Jhoran’s Fall, Ulvak’s Reach, Threxil, Desmir, Xarnis, Krellith, Harkuun, Zeruun
 ---

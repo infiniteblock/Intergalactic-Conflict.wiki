@@ -78,6 +78,7 @@ Brakkos is a shattered mining colony world where tectonic instability has torn a
 The planet is now a magnet for cults and seekers of hidden truth, who believe the gas induces divine visions. Every expedition to map the tunnels ends differently, and planetary scans show subtle rearrangements of geography over time. Something beneath Brakkos is waking—and it’s calling upward.
 
 **Planet: Nemeris**
+
 Nemeris is a twilight world where the sun barely breaches the horizon, casting eternal dusk across seas of rust-colored moss and spire-like rock formations. Once home to a nomadic civilization, it now lies eerily silent—its cities half-submerged in marshes that slowly consume metal and stone alike.
 
 Atmospheric readings reveal faint, repeating signals from beneath the surface—suggesting a subterranean intelligence or a forgotten network still transmitting. Survey teams often report lost time and fragmented memories, as if the planet itself resists being understood.

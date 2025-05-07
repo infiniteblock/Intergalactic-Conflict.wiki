@@ -2,10 +2,58 @@
 
 ![The_Hivebound_Coalition_logo_centered](https://github.com/user-attachments/assets/eab41a4a-b63f-42cb-9fa9-b78dc6f162ed)
 
-**Color**: Acid Green & Black
 #
 </div>
 
+# 🦗 Galactic Codex Entry: The Hivebound Coalition
+
+**Faction Type:** Biological, Swarm-Based  
+**Primary Colors:** Acid Green & Black  
+**Known For:** Collective consciousness, bioengineering, caste-based evolution  
+**Motto:** *“We are many. We are one. We are inevitable.”*
+
+---
+
+## 🧭 Overview
+
+The Hivebound Coalition is a convergence of insectoid swarm species united by instinct, pheromonal resonance, and deep genetic memory. Where most civilizations build governments, the Coalition grows them—each hive-planet a living organism, each queen a node in a vast bio-neural web.
+
+There are no individuals in the Coalition, only roles. Every drone, warrior, and breeder exists for the collective. Decisions are made through instinctive convergence rather than debate. Outsiders struggle to grasp their motives—because the swarm doesn’t think like you do. It reacts.
+
+---
+
+## 🧬 Core Values
+
+- **Instinct over intellect**  
+- **Unity over freedom**  
+- **Growth over stability**  
+- **Survival through adaptation**
+
+---
+
+## 🐜 Biology & Structure
+
+The Coalition’s forces are hatched, not recruited. Each caste is purpose-grown:
+- **Queens** direct strategy through pheromonal governance
+- **Drones** handle labor, exploration, and colony maintenance
+- **Warriors** are birthed during conflict seasons and molt rapidly for efficiency
+
+Entire worlds are terraformed through bio-seeding—spores that rewrite planetary ecosystems to suit the hive.
+
+---
+
+## 🍃 Technology & Evolution
+
+- **Symbiotic armor**: Grown into the exoskeleton  
+- **Living ships**: Void-adapted arthropods capable of spaceflight  
+- **Neural flowers**: Bio-nodes used to access swarm memory  
+- **Sporefields**: Biological detection webs that replace surveillance tech
+
+The Coalition evolves rather than invents. Their “technology” is more biology pushed to the edge of function and form.
+
+---
+
+## 🌑 Controlled Planets
 **Planet: Vireen**
 
 Vireen is a jungle world teeming with predatory flora and hive-minded fauna. Towering spore-trees drip bioluminescent resin, and the air is thick with swarming insect life that communicates through pheromones and color shifts. The jungle canopy shifts organically to protect or attack, acting as an extension of a vast biological neural net that spans continents.
@@ -36,3 +84,21 @@ Quenra’s surface is dominated by phosphorescent meadows that pulse and shift i
 
 Hivebound visitors find Quenra unnerving yet enlightening. Here, communication is not spoken, but experienced. Entire swarms have entered its glowing fields only to emerge days later altered—more unified, more aware. The Coalition now uses Quenra as a place of awakening, where new queens come to dream before returning to rule.
 
+---
+
+## 🌌 Diplomacy & Threat Assessment
+
+Diplomacy is rare and mediated through empathic translators or drone-proxies. Peace is a pause between infestations. When the Coalition expands, it does not negotiate—it assimilates.
+
+| Faction              | Stance                         |
+|----------------------|--------------------------------|
+| Sovereign Reach       | Hated (resist assimilation and poison hives) |
+| Aetherion Concord     | Conflicted (psionics disrupt cohesion) |
+| Synex Dominion        | Despised (lifeless and un-nourishing) |
+| Celestial Pact        | Avoided (emotionally dissonant) |
+| Obsidian Clade        | Opportunistically consumed     |
+
+---
+
+> “The swarm remembers. It feeds. It returns. You will become part of the song.”  
+> — Hivechant from the spawning pits of Vireen

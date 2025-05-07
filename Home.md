@@ -4,7 +4,6 @@
 #
 </div>
 
-# 🌌 Welcome to **Intergalactic Conflict**  
 **Version:** 1.12.2 Minecraft Modpack  
 **Setting:** A galaxy on the edge of collapse, where six major factions and countless worlds fight for survival, supremacy, or salvation.
 
@@ -56,12 +55,12 @@ No rules. No borders. Only opportunity and risk.
 ## 📦 Mod Highlights
 
 Some key mods that power your interstellar journey:
-- **Advanced Rocketry** – Reach space and colonize planets  
-- **Galacticraft/LibVulpes** – Orbital mechanics and base building  
+- **WarpDrive** – Reach space and colonize planets  
+- **ICBM & Techguns** – Nukes and weapons  
 - **Applied Energistics 2** – Smart storage and digital systems  
-- **Botania & Psi** – Magic through logic and psionics  
-- **Tinkers' Construct** – Custom gear and weaponry  
-- **Custom NPCs & FTB Utilities** – Faction quests, roleplay systems, and server control
+- **Botania & AoA** – Magic through logic and psionics  
+- **Armourer's Workshop** – Custom gear and weaponry  
+- **Custom NPCs & EagleFactions** – Faction quests, roleplay systems, and server control
 
 *Many systems have been customized to align with the galaxy's lore and faction dynamics.*
 
@@ -78,12 +77,10 @@ Some key mods that power your interstellar journey:
 
 ## 🛰 Community & Support
 
-- 💬 Join our Discord: *[Insert Server Link]*  
+- 💬 Join our Discord: *[https://discord.gg/hQyAEZV](https://discord.gg/hQyAEZV)*  
 - 📖 Read the Codex entries on each faction and planet  
 - 🛠 Report bugs, suggest features, and join events
 
 ---
 
 > “The stars remember. Will you be remembered, too?”
-
-🪐 **Welcome to Intergalactic Conflict. Forge your destiny.**

@@ -4,21 +4,22 @@ Main Faction's
 
 ### **The Sovereign Reach**: 7 planets
 * Zerath-9, Myros-3, Cryth, Hadrinox, Thalakar, Tyrellion, Varkalon
-
+---
 ### **The Aetherion Concord**: 6 planets
 * Velkara, Threnos, Auralis, Elystra, Illyra, Noctyra
-
+---
 ### **The Synex Dominion**: 6 planets
 * Draxilon, Kandara Prime, Nexari, Ferrinox, Aravex, Hexarion
-
+---
 ### **The Hivebound Coalition**: 5 planets
 * Vireen, Varnak, Vortan, Dravokh, Quenra
-
+---
 ### **The Celestial Pact**: 5 planets
 * Orryx, Silex V, Caerulon, Cryostera, Omnireth
-
+---
 ### **The Obsidian Clade**: 5 planets
 * Rhudaxx, Halixor, Braalor, Ossurian, Drelgar-7
-
+---
 ### **Contested Space**: 16 planets
 * 
+---

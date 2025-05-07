@@ -66,7 +66,7 @@ The Reach maintains formal embassies but rarely respects them. Treaties are tact
 > “The Reach is not merely territory—it is destiny enforced through will.”  
 > — High Executor Varlan Drayk, Command Sermon 998-A
 
-
+## Controlled Planets
 **Planet: Zerath-9**
 
 Zerath-9 orbits the fading star of a red giant system on the brink of supernova. Its skies are tinged with a permanent crimson hue, and the surface is scorched by unpredictable waves of radiation. The planet’s atmosphere is nearly gone, replaced by a shimmering layer of magnetic energy fields that flicker like auroras.*  Once home to a thriving research colony, the planet is now a forbidden zone, where only rogue explorers and desperate scientists dare to land.

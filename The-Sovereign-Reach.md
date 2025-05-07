@@ -1,4 +1,12 @@
-**=== The Sovereign Reach ===**
+<div align="center">
+
+![The_Sovereign_Reach_logo_centered](https://github.com/user-attachments/assets/ad0fcea3-d865-4051-9eb0-454f6f2f4f57)
+
+**Color**: Crimson & Gold
+#
+</div>
+
+
 
 **Planet: Zerath-9**
 

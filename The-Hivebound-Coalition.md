@@ -1,6 +1,6 @@
 <div align="center">
 
-![The_Hivebound_Coalition_logo_centered](https://github.com/user-attachments/assets/60461071-7ce6-4333-ba88-fe191ca67dd9)
+![The_Hivebound_Coalition_logo_centered](https://github.com/user-attachments/assets/eab41a4a-b63f-42cb-9fa9-b78dc6f162ed)
 
 **Color**: Acid Green & Black
 #

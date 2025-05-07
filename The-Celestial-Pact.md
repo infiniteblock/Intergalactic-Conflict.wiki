@@ -2,10 +2,10 @@
 
 ![The_Celestial_Pact_logo_centered](https://github.com/user-attachments/assets/ff365167-9f88-42b1-ba31-50e613d3bb44)
 
-**Color**: Azure & White
 #
 </div>
 
+## 🌑 Controlled Planets
 **Planet: Orryx**
 
 A gas giant of deep blue and violet hues, Orryx is home to vast atmospheric layers inhabited by sentient cloud-beings called the Virelli. These creatures exist in patterns of ionized gas and communicate using bursts of electromagnetic energy. To them, thought and weather are the same thing. Orryx’s storms can last centuries, guided by the slow and deliberate will of the Virelli collectives.

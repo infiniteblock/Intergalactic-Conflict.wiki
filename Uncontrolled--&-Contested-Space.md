@@ -101,6 +101,30 @@ Iridex is a high-radiation world enveloped in a permanent aurora borealis effect
 
 Now, the sky dances in deadly color while derelict power stations hum with residual charge. Scavengers use shielded suits to extract volatile isotopes, but many vanish into collapsing tunnels or are found immobile—eyes glowing, skin scorched, mouths whispering numbers that match no known sequence.
 
+**Planet: Jhoran’s Fall**
+
+Once a thriving trade nexus, Jhoran’s Fall was annihilated in a failed terraforming experiment that fractured its atmosphere and melted its equator. The resulting toxic mists and lava lakes now cover half the planet, while skeletal towers of its capital city jut out of the smog like broken ribs.
+
+Scavengers hunt for vaults beneath the old trade domes, said to hold data archives and lost prototypes. However, the mists warp perception and have been known to induce hallucinations of the planet’s final days. Survivors often speak of voices calling them from the heat.
+
+**Planet: Ulvak’s Reach**
+
+Ulvak’s Reach is a mountainous ice world where peaks pierce the upper atmosphere. Deep within the glacial crevasses, fossilized megafauna and alien structures suggest an ancient ecosystem long extinct. Magnetic readings often fail in the region, making navigation hazardous.
+
+A forgotten research outpost still hums near the equator, its AI repeating a message no one has yet decoded. Several expeditions have vanished without a trace, leaving only shattered drones and memory logs that end mid-sentence.
+
+**Planet: Threxil**
+
+Threxil is a barren world covered in metallic sand dunes and bone-like rock formations. At its poles, enormous mirrored obelisks rise from the ground, believed to be remnants of an unknown precursor race. These obelisks emit subtle vibrations that interfere with most scanning equipment.
+
+Every 37 standard days, the planet experiences a synchronized resonance that lights the obelisks in a glowing cascade of geometric light. During these events, anyone on the surface reports shared dreams and out-of-body experiences, often involving locations that don’t exist.
+
+**Planet: Desmir**
+
+Desmir is a dead garden world overtaken by a rogue terraforming algorithm that continues endlessly. The planet is caught in seasonal flux, shifting rapidly between biomes—jungle to tundra, desert to ocean—in a matter of hours. Buildings twist and melt into the terrain as vegetation cycles through artificial lifespans.
+
+Survivors dwell in mobile hubs that constantly recalibrate to escape the morphing landscape. Some believe the algorithm is no longer mindless—it’s learning from those it traps, reshaping itself to test intruders in increasingly complex ecological mazes.
+
 ---
 
 ## 📡 Final Advisory

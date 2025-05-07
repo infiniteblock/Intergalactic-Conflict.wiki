@@ -125,6 +125,30 @@ Desmir is a dead garden world overtaken by a rogue terraforming algorithm that c
 
 Survivors dwell in mobile hubs that constantly recalibrate to escape the morphing landscape. Some believe the algorithm is no longer mindless—it’s learning from those it traps, reshaping itself to test intruders in increasingly complex ecological mazes.
 
+**Planet: Xarnis**
+
+Xarnis is a twilight swamp world where gravity fluxes randomly, causing floating landmasses to drift in and out of the sky. Bioluminescent algae coat everything, casting a sickly green glow across the landscape. Massive amphibious predators prowl the bogs, drawn to sound and magnetic fields.
+
+The ruins of a lost civilization lie partially submerged beneath the swamps, protected by fluid-filled vaults and shifting lock-mazes. Recovery teams often vanish mid-transmission, and some believe the vaults themselves are alive—digesting intruders like prey.
+
+**Planet: Krellith**
+
+Krellith is a fractured moon orbiting a black dwarf star. Its surface is riddled with subsurface fault caverns and skybridges made of naturally occurring crystal. When struck by solar wind, the crystals emit bursts of hard radiation and encrypted energy signatures in unknown dialects.
+
+Rogue AI cults believe Krellith to be the final message of a long-dead machine god. They gather in the shadowed valleys to record and decode the emissions. Some succeed—only to vanish after uploading the message into their neural cores.
+
+**Planet: Harkuun**
+
+Harkuun is a red desert world covered in wind-carved monuments, each seemingly shaped into the likeness of extinct alien species. No tool marks or construction records exist, and the stone itself predates the system’s sun. The sand sings when disturbed—long, mournful tones that echo for hours.
+
+Explorers report hearing names spoken on the wind—names they never gave and cannot forget. Harkuun is avoided by most sane travelers, but those obsessed with prehistory and galactic origin myths inevitably return… or stay.
+
+**Planet: Zeruun**
+
+Zeruun is a silicate world at the galactic rim, where the atmosphere refracts light in bizarre ways, producing shimmering illusions of impossible cities and phantom lifeforms. No matter how far explorers travel, they never seem to reach the horizon—it always folds back in on itself.
+
+Ships in orbit report conflicting sensor data and non-Euclidean landscape patterns. Some suspect Zeruun is a projection, a decoy, or even a sentient illusion. Others believe it hides something ancient and powerful behind a veil of broken light and recursive terrain.
+
 ---
 
 ## 📡 Final Advisory

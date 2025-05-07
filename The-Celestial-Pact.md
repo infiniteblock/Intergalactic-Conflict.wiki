@@ -5,6 +5,57 @@
 #
 </div>
 
+# 🌌 Galactic Codex Entry: The Celestial Pact
+
+**Faction Type:** Ancient Scholars, Peacekeepers  
+**Primary Colors:** Azure & White  
+**Known For:** Preservation of knowledge, interstellar diplomacy, nonviolent defense  
+**Motto:** *“The stars remember. We preserve.”*
+
+---
+
+## 🧭 Overview
+
+The Celestial Pact is a coalition of ancient species and wise travelers dedicated to maintaining balance, history, and peace across the galaxy. Formed after the fall of several warring civilizations, the Pact believes survival depends not on dominance, but on preservation.
+
+Its members serve as archivists, translators, neutral mediators, and stewards of lost worlds. Though peaceful, the Pact is not defenseless—its ships use nonlethal gravitic field projectors and time-slowing harmonics to disable attackers.
+
+---
+
+## 📚 Core Values
+
+- **Preserve all knowledge**  
+- **Mediate before fighting**  
+- **Respect life and legacy**  
+- **Never forget the past**
+
+---
+
+## 🪐 Pillars of Civilization
+
+The Pact is anchored by five “Constellar Pillars”—core worlds where each major field of preservation is centered:
+- **The Archive**: Historical data and memory transference  
+- **The Axis**: Celestial navigation and planetary alignment  
+- **The Haven**: Refuge for displaced peoples and cultures  
+- **The Tribunal**: Diplomatic council and galactic arbitration  
+- **The Beacon**: Psionic communications and warning systems
+
+Each member race maintains guardianship over one or more Pillars.
+
+---
+
+## 🧠 Technology & Culture
+
+- **Gravity script archives**: Written knowledge encoded in planetary gravitational fluctuations  
+- **Stasis memory gardens**: Thought-chambers where knowledge is preserved in living plants  
+- **Concord harmonics**: Nonlethal weapons based on sound and rhythm  
+- **Memory orbs**: Portable experiences encoded in light and emotion
+
+Pact culture emphasizes beauty, ritual, and meaning. Even clothing and architecture are symbolic—each curve, color, and crest reflects historical truth.
+
+---
+
+
 ## 🌑 Controlled Planets
 **Planet: Orryx**
 
@@ -35,3 +86,22 @@ The inhabitants are pacifist scholars known as the Cryolume, beings of slow thou
 Omnireth is a neutral haven built atop a massive ringed plateau that spans continents. Gravity is reduced, allowing structures to float above the surface using ancient levitation pylons. The Pact uses it as a meeting ground for galactic diplomacy, science exchanges, and artifact storage.
 
 The air hums with peace-inducing frequencies maintained by harmonic towers, and weapons automatically deactivate upon entering its atmosphere. All who seek asylum are granted temporary residence—so long as they do not bring war. Omnireth is considered the heart of interstellar neutrality.
+
+---
+
+## 🌌 Diplomacy & Threat Assessment
+
+The Pact is a founding member of the Galactic Concord and holds observer status in most major factions. It rarely takes sides unless history is at risk of being lost.
+
+| Faction              | Stance                         |
+|----------------------|--------------------------------|
+| Sovereign Reach       | Distrusted (seen as authoritarian and reckless) |
+| Aetherion Concord     | Allied (shared values and visions) |
+| Synex Dominion        | Studied (views the Pact as obsolete but intriguing) |
+| Hivebound Coalition   | Cautiously avoided (instinct-driven chaos) |
+| Obsidian Clade        | Watched (a threat to knowledge preservation) |
+
+---
+
+> “Peace is not the absence of conflict—it is the memory of all that came before, honored and unbroken.”  
+> — Pact Archivist Velaan of Cryostera

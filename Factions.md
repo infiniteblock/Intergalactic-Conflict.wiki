@@ -14,12 +14,12 @@ Main Faction's
 ### 🦗 **[The Hivebound Coalition](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Hivebound-Coalition)**: 5 planets
 * Vireen, Varnak, Vortan, Dravokh, Quenra
 ---
-### 🌌 **The Celestial Pact**: 5 planets
+### 🌌 **[The Celestial Pact](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Celestial-Pact)**: 5 planets
 * Orryx, Silex V, Caerulon, Cryostera, Omnireth
 ---
-### 🔥 **The Obsidian Clade**: 5 planets
+### 🔥 **[The Obsidian Clade](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Obsidian-Clade)**: 5 planets
 * Rhudaxx, Halixor, Braalor, Ossurian, Drelgar-7
 ---
-### ⚠️ **Contested Space**: 16 planets
+### ⚠️ **[Uncontrolled & Contested Space](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/Uncontrolled--&-Contested-Space)**: 16 planets
 * Kaelisar, Solvane, Naruuk, Brakkos, Nemeris, Relkara, Vyssan, Iridex, Jhoran’s Fall, Ulvak’s Reach, Threxil, Desmir, Xarnis, Krellith, Harkuun, Zeruun
 ---

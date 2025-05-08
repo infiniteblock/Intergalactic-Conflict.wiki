@@ -5,7 +5,7 @@ Main Faction's
 ### 🛡️ **[The Sovereign Reach](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Sovereign-Reach)**: 7 planets
 * Zerath-9, Myros-3, Cryth, Hadrinox, Thalakar, Tyrellion, Varkalon
 ---
-### 🧠 **The Aetherion Concord**: 6 planets
+### 🧠 **[The Aetherion Concord](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Aetherion-Concord)**: 6 planets
 * Velkara, Threnos, Auralis, Elystra, Illyra, Noctyra
 ---
 ### 🤖 **The Synex Dominion**: 6 planets

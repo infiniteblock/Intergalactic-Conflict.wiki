@@ -8,7 +8,7 @@ Main Faction's
 ### 🧠 **[The Aetherion Concord](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Aetherion-Concord)**: 6 planets
 * Velkara, Threnos, Auralis, Elystra, Illyra, Noctyra
 ---
-### 🤖 **The Synex Dominion**: 6 planets
+### 🤖 **[The Synex Dominion](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Synex-Dominion)**: 6 planets
 * Draxilon, Kandara Prime, Nexari, Ferrinox, Aravex, Hexarion
 ---
 ### 🦗 **The Hivebound Coalition**: 5 planets

@@ -11,7 +11,7 @@ Main Faction's
 ### 🤖 **[The Synex Dominion](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Synex-Dominion)**: 6 planets
 * Draxilon, Kandara Prime, Nexari, Ferrinox, Aravex, Hexarion
 ---
-### 🦗 **The Hivebound Coalition**: 5 planets
+### 🦗 **[The Hivebound Coalition](https://github.com/infiniteblock/Intergalactic-Conflict/wiki/The-Hivebound-Coalition)**: 5 planets
 * Vireen, Varnak, Vortan, Dravokh, Quenra
 ---
 ### 🌌 **The Celestial Pact**: 5 planets
